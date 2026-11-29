@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /SPEC.md
+Disallow: /tools/
 
 Host: https://chasovshik.uz
 Sitemap: https://chasovshik.uz/sitemap.xml

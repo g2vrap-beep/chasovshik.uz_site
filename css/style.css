@@ -73,6 +73,11 @@ p { margin: 0 0 1em; }
 .nav { display: flex; gap: 28px; margin-left: auto; }
 .nav a { text-decoration: none; color: var(--mute); font-size: 15px; transition: color .2s; }
 .nav a:hover { color: var(--white); }
+.langs { display: flex; gap: 2px; font-size: 13px; letter-spacing: .04em; }
+.langs a { padding: 6px 7px; color: var(--mute); text-decoration: none; border-radius: 6px; transition: color .2s; }
+.langs a:hover { color: var(--white); }
+.langs a[aria-current] { color: var(--copper-txt); }
+.langs a:focus-visible { outline: 1px solid var(--copper-txt); }
 
 /* ---------- HERO: сборка ---------- */
 .assemble { position: relative; height: 680vh; }
@@ -158,6 +163,8 @@ p { margin: 0 0 1em; }
 /* ---------- калькулятор ---------- */
 .calc { background: var(--brown); }
 .calc-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+.calc-grid > * { min-width: 0; }
+.chips label { max-width: 100%; }
 .calc-text h2 { margin-bottom: 24px; }
 .calc-text p { color: var(--mute); max-width: 28rem; }
 .calc-box { background: var(--black); border: 1px solid var(--line); border-radius: 4px; padding: clamp(22px, 3vw, 40px); }
@@ -321,14 +328,16 @@ address .addr { font: 400 18px/1.45 var(--head); text-transform: uppercase; }
 /* ---------- планшет и телефон ---------- */
 @media (max-width: 1080px) {
   .nav { display: none; }
-  .top .btn-small { margin-left: auto; }
+  .langs { margin-left: auto; }
   .tariff { grid-template-columns: 1fr; }
   .why-grid, .faq-grid { grid-template-columns: 1fr; gap: 40px; }
 }
 
 @media (max-width: 820px) {
   body { font-size: 16px; padding-bottom: 64px; }
-  .top { height: 60px; }
+  .top { height: 60px; gap: 10px; }
+  .langs a { padding: 6px 5px; }
+  .top .btn-small { padding: 0 14px; font-size: 14px; }
   .logo svg { height: 30px; }
   .about { grid-template-columns: 1fr; }
   .about-text { justify-self: stretch; }

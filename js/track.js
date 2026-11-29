@@ -71,7 +71,7 @@
   var mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   function openTelegram(text, place, service) {
     var user = (window.SITE && window.SITE.telegram) || 'chasovshikuz_mirobod';
-    var msg = (text || 'Здравствуйте! Хочу узнать про ремонт часов.') + ' [' + SRC + ']';
+    var msg = (text || (window.T && window.T.tgDefault) || 'Здравствуйте! Хочу узнать про ремонт часов.') + ' [' + SRC + ']';
     var enc = encodeURIComponent(msg);
     var web = 'https://t.me/' + user + '?text=' + enc;
     track('telegram_click', { place: place || '', service: service || '' });

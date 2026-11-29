@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var A = 'assets/watch/';
+  var A = '/assets/watch/';
   var CX = 150, CY = 240;
   var NS = 'http://www.w3.org/2000/svg';
 
@@ -160,7 +160,7 @@
     x: CX, y: 270, 'font-size': 2.9, 'text-anchor': 'middle', 'letter-spacing': .5,
     'font-family': 'Unbounded, Arial, sans-serif', fill: '#e4ebe7', opacity: .85
   }, dg);
-  tag.textContent = 'ВРЕМЯ БЕСЦЕННО';
+  tag.textContent = (window.T && window.T.tagline) || 'ВРЕМЯ БЕСЦЕННО';
 
   img(L.bezel, part('bezel'));
 
