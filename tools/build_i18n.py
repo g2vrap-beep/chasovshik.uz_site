@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Собирает /uz/index.html и /en/index.html из русского index.html.
+"""Собирает /uz/index.html и /en/index.html из русского ru/index.html.
 Запуск из корня репозитория:  python3 tools/build_i18n.py
-После любых правок русского текста в index.html — добавить перевод сюда и перезапустить.
+После любых правок русского текста в ru/index.html — добавить перевод сюда и перезапустить.
 Названия услуг/цены для таблиц и калькулятора переводятся в js/data.js (window.I18N)."""
 import json, re, sys, os
 
@@ -19,14 +19,14 @@ T = [
 ('content="ремонт часов Ташкент, часовая мастерская Ташкент, часовщик Ташкент, репассаж часов, замена батарейки в часах, замена стекла часов, полировка часов, ремонт механических часов, ремонт Rolex Ташкент, soat ta\'mirlash Toshkent"',
  'content="soat ta\'mirlash Toshkent, soat ta’miri, soat ustaxonasi Toshkent, soatsoz Toshkent, soat remont Toshkent, soat batareyasini almashtirish, soat oynasini almashtirish, soat sayqallash, mexanik soat ta\'miri, Rolex ta\'mirlash Toshkent"',
  'content="watch repair Tashkent, watchmaker Tashkent, watch service Tashkent, watch battery replacement Tashkent, watch crystal replacement, watch polishing, mechanical watch repair Uzbekistan, Rolex service Tashkent"'),
-('<link rel="canonical" href="https://chasovshik.uz/">',
+('<link rel="canonical" href="https://chasovshik.uz/ru/">',
  '<link rel="canonical" href="https://chasovshik.uz/uz/">',
  '<link rel="canonical" href="https://chasovshik.uz/en/">'),
 ('<meta name="geo.placename" content="Ташкент">', '<meta name="geo.placename" content="Toshkent">', '<meta name="geo.placename" content="Tashkent">'),
 ('<meta property="og:locale" content="ru_RU">',
  '<meta property="og:locale" content="uz_UZ">\n<meta property="og:locale:alternate" content="ru_RU">\n<meta property="og:locale:alternate" content="en_US">',
  '<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="ru_RU">\n<meta property="og:locale:alternate" content="uz_UZ">'),
-('<meta property="og:url" content="https://chasovshik.uz/">', '<meta property="og:url" content="https://chasovshik.uz/uz/">', '<meta property="og:url" content="https://chasovshik.uz/en/">'),
+('<meta property="og:url" content="https://chasovshik.uz/ru/">', '<meta property="og:url" content="https://chasovshik.uz/uz/">', '<meta property="og:url" content="https://chasovshik.uz/en/">'),
 ('content="Ремонт часов в Ташкенте — CHASOVSHIK"', 'content="Toshkentda soat ta’mirlash — CHASOVSHIK"', 'content="Watch repair in Tashkent — CHASOVSHIK"'),
 ('content="Репассаж, ремонт, полировка, замена стекла, стрелок, батареек и браслетов. Бесплатная диагностика, гарантия до года."',
  'content="Repassaj, ta’mir, sayqallash, oyna, mil, batareya va bilaguzuk almashtirish. Bepul diagnostika, 1 yilgacha kafolat."',
@@ -230,7 +230,7 @@ def ld_blocks(s):
 
 def build(lang):
     i = LANGS[lang]
-    s = open(os.path.join(ROOT, 'index.html'), encoding='utf8').read()
+    s = open(os.path.join(ROOT, 'ru', 'index.html'), encoding='utf8').read()
     s = s.replace('<html lang="ru">', '<html lang="%s">' % lang, 1)
     miss = []
     for row in T:

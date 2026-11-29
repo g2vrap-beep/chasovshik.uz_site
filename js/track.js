@@ -22,7 +22,7 @@
       if (paid || (q.get('fbclid') && (code === 'IG' || code === 'FB'))) code += '-ADS';
     } else if (q.get('fbclid')) code = 'FB';
     else {
-      var r = document.referrer, h = '';
+      var r = window.CHS_REF != null ? window.CHS_REF : document.referrer, h = '';
       try { h = r ? new URL(r).hostname : ''; } catch (e) {}
       if (!h || h === location.hostname) code = 'DIRECT';
       else if (/google\./.test(h)) code = 'G';
@@ -116,5 +116,11 @@
     if (e.target.name === 'kind') track('calc_kind', { kind: e.target.value });
   });
 
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.langs a');
+    if (!a) return;
+    try { localStorage.setItem('chs_lang', a.getAttribute('lang')); } catch (x) {}
+    track('lang_switch', { to: a.getAttribute('lang') });
+  });
   window.CHS = { source: SRC, track: track, once: once, openTelegram: openTelegram };
 })();

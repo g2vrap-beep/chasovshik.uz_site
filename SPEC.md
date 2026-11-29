@@ -194,6 +194,6 @@ assets/watch/*.avif
 - [ ] Яндекс Вебмастер и Google Search Console, sitemap
 
 ## Языки (ru / uz / en)
-- Русский — `index.html` (корень), узбекский — `/uz/`, английский — `/en/`. Переключатель RU · UZ · EN в шапке, hreflang во всех трёх страницах и в sitemap.xml.
-- `uz/index.html` и `en/index.html` **не править руками** — они собираются из `index.html`: `python3 tools/build_i18n.py`. Новый русский текст → добавить строку перевода в `tools/build_i18n.py` (скрипт покажет, что осталось без перевода).
+- Русский — `/ru/` (`ru/index.html`), узбекский — `/uz/`, английский — `/en/`. Корень `/` — только редирект: выбранный ранее язык (localStorage chs_lang) → язык телефона → русский; реферер передаётся через sessionStorage chs_ref, UTM сохраняются. Переключатель RU · UZ · EN в шапке, hreflang во всех трёх страницах и в sitemap.xml.
+- `uz/index.html` и `en/index.html` **не править руками** — они собираются из `ru/index.html`: `python3 tools/build_i18n.py`. Новый русский текст в `ru/index.html` → добавить строку перевода в `tools/build_i18n.py` (скрипт покажет, что осталось без перевода).
 - Названия услуг, разделы тарифа, подписи калькулятора, сообщения в Telegram и надпись на циферблате — `window.I18N` в `js/data.js`. Цены общие для всех языков (PRICES).

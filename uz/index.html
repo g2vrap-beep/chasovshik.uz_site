@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
+/* реферер до редиректа с корня (иначе Instagram/Google теряются) */
+window.CHS_REF = document.referrer;
+try { var _r = sessionStorage.getItem('chs_ref'); if (_r) { window.CHS_REF = _r; sessionStorage.removeItem('chs_ref'); } } catch (e) {}
 (function(m,e,t,r,i,k,a){
 m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
 m[i].l=1*new Date();
@@ -12,7 +15,7 @@ for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src =
 k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
 })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114705394', 'ym');
 
-ym(114705394, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+ym(114705394, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: window.CHS_REF, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <!-- /Yandex.Metrika counter -->
 <title>Toshkentda soat ta’mirlash — CHASOVSHIK soat ustaxonasi</title>
@@ -20,7 +23,7 @@ ym(114705394, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLa
 <meta name="keywords" content="soat ta'mirlash Toshkent, soat ta’miri, soat ustaxonasi Toshkent, soatsoz Toshkent, soat remont Toshkent, soat batareyasini almashtirish, soat oynasini almashtirish, soat sayqallash, mexanik soat ta'miri, Rolex ta'mirlash Toshkent">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://chasovshik.uz/uz/">
-<link rel="alternate" hreflang="ru" href="https://chasovshik.uz/">
+<link rel="alternate" hreflang="ru" href="https://chasovshik.uz/ru/">
 <link rel="alternate" hreflang="uz" href="https://chasovshik.uz/uz/">
 <link rel="alternate" hreflang="en" href="https://chasovshik.uz/en/">
 <link rel="alternate" hreflang="x-default" href="https://chasovshik.uz/">
@@ -449,7 +452,7 @@ body.is-loading{overflow:hidden}
     <a href="#process">Qanday ishlaymiz</a>
     <a href="#contacts">Manzil</a>
   </nav>
-  <nav class="langs" aria-label="Sayt tili"><a href="/" hreflang="ru" lang="ru">RU</a><a href="/uz/" hreflang="uz" lang="uz" aria-current="page">UZ</a><a href="/en/" hreflang="en" lang="en">EN</a></nav>
+  <nav class="langs" aria-label="Sayt tili"><a href="/ru/" hreflang="ru" lang="ru">RU</a><a href="/uz/" hreflang="uz" lang="uz" aria-current="page">UZ</a><a href="/en/" hreflang="en" lang="en">EN</a></nav>
   <a class="btn btn-small js-tg" href="https://t.me/chasovshikuz_mirobod" data-place="header">Yozilish</a>
 </header>
 
@@ -650,7 +653,7 @@ body.is-loading{overflow:hidden}
 
 <script src="/js/data.js?v=9"></script>
 <script src="/js/watch.js?v=9"></script>
-<script src="/js/track.js?v=11"></script>
+<script src="/js/track.js?v=12"></script>
 <script src="/js/main.js?v=9"></script>
 </body>
 </html>
