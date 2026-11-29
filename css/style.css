@@ -325,6 +325,12 @@ address .addr { font: 400 18px/1.45 var(--head); text-transform: uppercase; }
 
 /* экран загрузки — стили вшиты в <head> index.html */
 
+/* марки */
+.brands h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 40px; }
+.brand-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 18px 44px; align-items: baseline; }
+.brand-list li { font: 400 clamp(18px, 2.2vw, 28px)/1.2 var(--head); color: var(--copper-txt); letter-spacing: .02em; }
+.brand-note { margin: 44px 0 0; font-size: 13px; color: var(--mute); max-width: 40rem; }
+
 /* ---------- планшет и телефон ---------- */
 @media (max-width: 1080px) {
   .nav { display: none; }

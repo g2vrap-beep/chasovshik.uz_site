@@ -97,6 +97,11 @@ T = [
  'Our watchmakers are more than technicians: they are keepers of time, skilled in fine mechanics and restoration. Every part and every wheel is carefully inspected and treated, so your watch shines again and serves you for years to come.'),
 ('CHASOVSHIK — точность в деталях, мастерство в каждом движении.', 'CHASOVSHIK — detallarda aniqlik, har bir harakatda mahorat.', 'CHASOVSHIK — precision in detail, mastery in every movement.'),
 ('alt="Механизм часов крупным планом"', 'alt="Soat mexanizmi yaqindan"', 'alt="Close-up of a watch movement"'),
+# ---------- brands ----------
+('<h2 id="brands-h">Ремонтируем часы любых марок</h2>', '<h2 id="brands-h">Har qanday markadagi soatlarni ta’mirlaymiz</h2>', '<h2 id="brands-h">We repair watches of every brand</h2>'),
+('Названия марок приведены для примера. CHASOVSHIK — независимая мастерская, не официальный сервис производителей.',
+ 'Markalar nomi misol tariqasida keltirilgan. CHASOVSHIK — mustaqil ustaxona, ishlab chiqaruvchilarning rasmiy servisi emas.',
+ 'Brand names are given as examples. CHASOVSHIK is an independent workshop, not an authorised service centre of the manufacturers.'),
 # ---------- why ----------
 ('<h2>Почему нам доверяют часы</h2>', '<h2>Nega bizga soatlarini ishonishadi</h2>', '<h2>Why people trust us with their watches</h2>'),
 ('<dt>Каждый мастер делает только своё</dt><dd>Механизмами занимаются три мастера, корпусами — отдельный полировщик, стёклами — отдельный специалист. Никто не берётся за чужую работу.</dd>',

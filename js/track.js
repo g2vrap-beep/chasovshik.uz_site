@@ -102,7 +102,7 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { once('view_' + en.target.id); io.unobserve(en.target); } });
     }, { threshold: .35 });
-    ['prices', 'calc', 'about', 'why', 'process', 'faq', 'contacts'].forEach(function (id) {
+    ['prices', 'calc', 'about', 'brands', 'why', 'process', 'faq', 'contacts'].forEach(function (id) {
       var el = document.getElementById(id); if (el) io.observe(el);
     });
   }
