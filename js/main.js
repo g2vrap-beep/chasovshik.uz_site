@@ -74,4 +74,32 @@
     window.CHS.openTelegram(msg, 'calculator', item.id);
   });
   draw();
+
+  /* ---------- предупреждение о cookie ---------- */
+  (function () {
+    var KEY = 'chs_cookie_ok';
+    try { if (localStorage.getItem(KEY)) return; } catch (e) { return; }
+    function show() {
+      var box = document.createElement('div');
+      box.className = 'cookie';
+      box.setAttribute('role', 'region');
+      box.setAttribute('aria-label', 'Cookie');
+      box.innerHTML = '<p></p><button type="button" class="btn btn-small"></button>';
+      box.querySelector('p').textContent = T.cookie;
+      var b = box.querySelector('button');
+      b.textContent = T.cookieOk;
+      b.addEventListener('click', function () {
+        try { localStorage.setItem(KEY, '1'); } catch (e) {}
+        box.classList.remove('is-on');
+        setTimeout(function () { box.remove(); }, 400);
+      });
+      document.body.appendChild(box);
+      requestAnimationFrame(function () { box.classList.add('is-on'); });
+    }
+    /* показываем после загрузки и небольшой паузы, чтобы не закрывать первый экран */
+    (function wait() {
+      if (document.body.classList.contains('is-loading')) return setTimeout(wait, 300);
+      setTimeout(show, 2500);
+    })();
+  })();
 })();

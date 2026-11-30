@@ -331,6 +331,19 @@ address .addr { font: 400 18px/1.45 var(--head); text-transform: uppercase; }
 .brand-list li { font: 400 clamp(18px, 2.2vw, 28px)/1.2 var(--head); color: var(--copper-txt); letter-spacing: .02em; }
 .brand-note { margin: 44px 0 0; font-size: 13px; color: var(--mute); max-width: 40rem; }
 
+/* cookie */
+.cookie {
+  position: fixed; z-index: 60; left: 24px; bottom: 24px; max-width: 440px;
+  display: flex; gap: 18px; align-items: center;
+  padding: 16px 16px 16px 20px; background: rgba(20, 13, 8, .96); border: 1px solid var(--line-2);
+  border-radius: 12px; box-shadow: 0 12px 40px rgba(0, 0, 0, .5);
+  opacity: 0; transform: translateY(12px); transition: opacity .35s, transform .35s;
+}
+.cookie.is-on { opacity: 1; transform: none; }
+.cookie p { margin: 0; font-size: 13px; line-height: 1.45; color: var(--mute); }
+.cookie .btn-small { flex: none; }
+@media (prefers-reduced-motion: reduce) { .cookie { transition: none; } }
+
 /* ---------- планшет и телефон ---------- */
 @media (max-width: 1080px) {
   .nav { display: none; }
@@ -398,6 +411,7 @@ address .addr { font: 400 18px/1.45 var(--head); text-transform: uppercase; }
   .contacts-grid { grid-template-columns: 1fr; gap: 40px; }
   .map, .map iframe { min-height: 320px; }
 
+  .cookie { left: 12px; right: 12px; bottom: 68px; max-width: none; padding: 14px; gap: 12px; }
   .mbar {
     display: grid; grid-template-columns: 1fr 1fr; position: fixed; inset: auto 0 0; z-index: 30;
     padding-bottom: env(safe-area-inset-bottom); background: var(--black); border-top: 1px solid var(--line);
