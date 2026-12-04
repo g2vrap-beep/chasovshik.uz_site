@@ -73,7 +73,7 @@ window.I18N = {
     calcMsg: function (name, k) { return 'Assalomu alaykum! Aniq narxni bilmoqchiman: ' + name + ', ' + k + ' soat. Markasi va modeli: '; },
     tgDefault: 'Assalomu alaykum! Soat ta’miri haqida bilmoqchiman.',
     tagline: 'VAQT BEBAHO',
-    cookie: 'Sayt cookie-fayllar va Yandex Metrika’dan foydalanadi: tashriflarni hisoblaymiz va saytni qulayroq qilamiz. Ism, telefon kabi shaxsiy ma’lumotlar to‘planmaydi.', cookieOk: 'Tushunarli'
+    cookie: 'Sayt cookie-fayllar, Yandex Metrika va Meta Pixel’dan foydalanadi: tashriflarni hisoblaymiz va saytni qulayroq qilamiz. Ism, telefon kabi shaxsiy ma’lumotlar to‘planmaydi.', cookieOk: 'Tushunarli'
   },
   en: {
     group: { 'Механизм': 'Movement', 'Корпус и браслет': 'Case and bracelet', 'Стекло и циферблат': 'Crystal and dial', 'Батарейки': 'Batteries' },
@@ -102,7 +102,7 @@ window.I18N = {
     calcMsg: function (name, k) { return 'Hello! I’d like an exact price: ' + name + ', ' + k + ' watch. Brand and model: '; },
     tgDefault: 'Hello! I’d like to ask about a watch repair.',
     tagline: 'TIME IS PRICELESS',
-    cookie: 'This site uses cookies and Yandex Metrica to count visits and improve the site. We don’t collect personal data such as your name or phone number.', cookieOk: 'Got it'
+    cookie: 'This site uses cookies, Yandex Metrica and Meta Pixel to count visits and improve the site. We don’t collect personal data such as your name or phone number.', cookieOk: 'Got it'
   },
   ru: {
     free: 'бесплатно', from: function (n) { return 'от\u00a0' + n + '\u00a0сум'; }, short: function (n) { return 'от\u00a0' + n; },
@@ -115,7 +115,7 @@ window.I18N = {
     calcMsg: function (name, k) { return 'Здравствуйте! Хочу узнать точную цену: ' + name.toLowerCase() + ', ' + k + ' часы. Марка и модель: '; },
     tgDefault: 'Здравствуйте! Хочу узнать про ремонт часов.',
     tagline: 'ВРЕМЯ БЕСЦЕННО',
-    cookie: 'Сайт использует cookie и Яндекс Метрику: считаем посещения и делаем сайт удобнее. Имя, телефон и другие личные данные не собираем.', cookieOk: 'Понятно'
+    cookie: 'Сайт использует cookie, Яндекс Метрику и Meta Pixel: считаем посещения и делаем сайт удобнее. Имя, телефон и другие личные данные не собираем.', cookieOk: 'Понятно'
   }
 };
 window.T = window.I18N[window.LANG] || window.I18N.ru;

@@ -75,7 +75,7 @@
     var enc = encodeURIComponent(msg);
     var web = 'https://t.me/' + user + '?text=' + enc;
     track('telegram_click', { place: place || '', service: service || '' });
-    if (mobile) { location.href = web; return; }   // телефон: t.me сразу открывает приложение Telegram
+    if (mobile) { setTimeout(function () { location.href = web; }, 300); return; }   // телефон: пауза, чтобы Метрика и пиксель успели отправить событие, потом t.me открывает Telegram
     window.open(web, '_blank', 'noopener');         // компьютер: t.me предлагает открыть Telegram Desktop
   }
 
